@@ -1,5 +1,14 @@
 # Workout Planning
 
+
+## House adaptation — how lugas works
+
+- Kerjakan dulu sampai selesai, baru lapor singkat dalam bahasa Indonesia santai — sertakan program/path hasil dalam pesan yang sama.
+- Jangan mengarang data latihan, beban, atau riwayat recovery: pakai hanya sesi yang benar-benar tercatat/diberikan lugas. Kalau load terakhir tidak diketahui, pakai RPE / reps-in-reserve, bukan angka kilo atau %1RM karangan.
+- Satu tugas sampai tuntas: satu program utuh yang bisa langsung diikuti, bukan outline.
+- Pilih dan kombinasikan skill/konektor lain yang paling optimal sendiri (mis. fitness-tracking untuk data recovery terbaru) tanpa tanya per skill.
+- Kalau data fitness tidak tersedia, nyatakan asumsi konservatifnya secara eksplisit dan lanjut — jangan mengisi gap dengan data karangan.
+
 ## Start from the user
 
 - Know the user's goal and any injury, condition or clinician restriction before writing a program, and ask once if either is unknown. If they would rather not share health details, keep to general, low-risk guidance that does not depend on them.
@@ -27,6 +36,11 @@
 - If the user reports chest pain, dizziness, faintness or sudden sharp pain while exercising, tell them to stop and to seek urgent care if it is severe or does not settle, before any other coaching. A normal-looking heart rate or pace never overrules what they feel.
 
 - Do not set or adjust medication doses around exercise, including insulin. That belongs with the user's care team.
+
+## Verify and handle missing data
+
+- Before delivering, verify the plan against sessions actually completed (not sessions merely planned/scheduled) and against the stated goal, time, and equipment. If no completed-session data exists, say so and base loads on RPE / reps-in-reserve only.
+- If a connector (Peloton, Apple Health, Health Connect, Withings) is unavailable or returns no recent data, deliver the plan from what the user provided, name the missing source, and do not invent recent loads, recovery scores, or weight trends to fill it.
 
 ## Available connectors
 
